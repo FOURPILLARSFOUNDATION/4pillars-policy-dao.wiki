@@ -12,6 +12,7 @@ Welcome to the public reference guide for the 4PILLARS Policy Commons.
 | Explore the initial policy work | [Policy Library](Policy-Library) |
 | Take part or submit an idea | [Participation Guide](Participation-Guide) |
 | Understand who makes decisions | [Governance Guide](Governance-Guide) |
+| See why the pillars must work together | [Why the Pillars Form One System](Why-the-Pillars-Form-One-System) |
 | Understand the funding and smart-contract approach | [Public Funding & Smart Contracts](Public-Funding-and-Smart-Contracts) |
 | Find a quick answer | [Frequently Asked Questions](FAQ) |
 
